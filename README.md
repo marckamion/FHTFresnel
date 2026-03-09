@@ -9,7 +9,7 @@ This C code implements a Nonuniform Fast Hankel Transform (NUFHT) for the evalua
 The project consists of the following files and directories:
 
 - **src/**: Contains the source code files for the NUFHT implementation.
-  - `axifresnel_jan13.c`: Implements the parallel evaluation of the Fresnel-type integral using NUFHT.
+  - `axifresnel.c`: Implements the parallel evaluation of the Fresnel-type integral using NUFHT.
   - `fast_hankel_nufht.c`: Contains the main algorithm for the NUFHT, including setup and execution functions.
   - `fast_hankel_nufht.h`: Header file declaring functions and data structures for NUFHT operations.
   - `expansions.c`: Implements various expansion techniques used in the NUFHT.
