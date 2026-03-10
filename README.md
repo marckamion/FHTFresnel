@@ -2,7 +2,7 @@
 
 ## Overview
 
-This C code implements a Nonuniform Fast Hankel Transform (NUFHT) for the evaluation of Fresnel-type integrals F(w,y) on a w-y grid. The NUFHT algorithm is translated from Julia (FastTransforms.jl) to C, generalizing to a batch mode to allow several NUFHTs with the same grid to be evaluated simultaneously, and also to allow for parallel processing.
+This C code implements a Nonuniform Fast Hankel Transform (NUFHT) for the evaluation of Fresnel-type integrals F(w,y) on a w-y grid. The NUFHT algorithm is translated from Julia (FastTransforms.jl) to C, generalizing to a batch mode to allow several NUFHTs with the same grid to be evaluated simultaneously, and also to allow for parallel processing.  This code was developed as part of the work reported in "Fast Fourier Transform evaluation of the Fresnel integral for gravitational-wave lensing," by Nino Ephremidze, Marc Kamionkowski, and Cora Dvorkin, arXiv:2610.?????.
 
 ## Project Structure
 
